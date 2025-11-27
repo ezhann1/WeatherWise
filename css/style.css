@@ -1,0 +1,157 @@
+/* Reset dan Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #020D45, #020D45);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background: rgba(0, 0, 0, 0);
+    padding: 1rem;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+nav h1 {
+    font-size: 2rem;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+nav a.active, nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main */
+main {
+    flex: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+form {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+input {
+    padding: 0.5rem;
+    border: none;
+    border-radius: 5px;
+    width: 250px;
+}
+button {
+    padding: 0.5rem 1rem;
+    background: #32425D;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+button:hover {
+    background: #657898;
+}
+
+/* Weather Display */
+.weather-display, .forecast-display {
+    display: grid;
+    gap: 1rem;
+}
+.weather-card {
+    background: radial-gradient(107.32% 141.42% at 0% 0%, rgba(255, 255, 255, 0.40) 0%, rgba(255, 255, 255, 0.00) 100%); /* Radial gradient dari Figma */
+    backdrop-filter: blur(21px); /* Blur dari Figma */
+    -webkit-backdrop-filter: blur(21px); /* Kompatibilitas browser */
+    border: 0.5px solid #FFF; /* Border putih tebal dari Figma */
+    border-radius: 50px; /* Sudut sangat membulat dari Figma */
+    box-shadow: -5px -5px 250px 0 rgba(255, 255, 255, 0.02) inset; /* Inset shadow dari Figma */
+    padding: 1.5rem; /* Sedikit lebih besar untuk efek */
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s; /* Tambah transisi untuk shadow */
+}
+.weather-card:hover {
+    transform: translateY(-5px);
+    box-shadow: -5px -5px 250px 0 rgba(255, 255, 255, 0.05) inset; /* Tingkatkan opacity inset shadow saat hover */
+}
+.weather-card img {
+    width: 80px;
+    height: 80px;
+}
+.weather-card h3 {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+}
+.weather-card p {
+    margin: 0.25rem 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0);
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    nav ul {
+        justify-content: center;
+    }
+    form {
+        flex-direction: column;
+        align-items: center;
+    }
+    input {
+        width: 100%;
+        max-width: 300px;
+    }
+    .weather-display, .forecast-display {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h2 {
+        font-size: 2rem;
+    }
+    .weather-card {
+        padding: 0.5rem;
+    }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherWise - Current Weather</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>WeatherWise</h1>
+            <ul>
+                <li><a href="index.html" class="active">Current</a></li>
+                <li><a href="forecast.html">Forecast</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <h2>Check the Weather</h2>
+            <form id="weather-form">
+                <input type="text" id="city-input" placeholder="Enter city name" required>
+                <button type="submit">Search</button>
+            </form>
+        </section>
+        
+        <section class="weather-display" id="weather-display">
+            <!-- Data cuaca akan ditampilkan di sini -->
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 WeatherWise. Powered by OpenWeather API.</p>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherWise - 5-Day Forecast</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>WeatherWise</h1>
+            <ul>
+                <li><a href="index.html">Current</a></li>
+                <li><a href="forecast.html" class="active">Forecast</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="hero">
+            <h2>5-Day Weather Forecast</h2>
+            <form id="forecast-form">
+                <input type="text" id="city-input" placeholder="Enter city name" required>
+                <button type="submit">Get Forecast</button>
+            </form>
+        </section>
+        
+        <section class="forecast-display" id="forecast-display">
+            <!-- Data forecast akan ditampilkan di sini -->
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 WeatherWise. Powered by OpenWeather API.</p>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>
